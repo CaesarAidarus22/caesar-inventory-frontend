@@ -282,9 +282,26 @@ const Products = () => {
                   className="border-t border-slate-200 hover:bg-slate-50 transition"
                 >
 
-                  <td className="px-6 py-4 font-medium text-slate-800">
+              <td className="px-6 py-4">
+
+                <div className="flex items-center gap-3">
+
+                  <img
+                    src={
+                      product.image ||
+                      "https://via.placeholder.com/60"
+                    }
+                    alt={product.name}
+                    className="w-12 h-12 rounded-xl object-cover border"
+                  />
+
+                  <span className="font-medium text-slate-800">
                     {product.name}
-                  </td>
+                  </span>
+
+                </div>
+
+              </td>
 
                   <td className="px-6 py-4 text-slate-600">
                     {product.category}

@@ -11,18 +11,22 @@ import { useState, useEffect } from "react";
     if (!isOpen || !product) return null;
 
     const [formData, setFormData] = useState({
-    name: "",
-    category: "",
-    stock: "",
+      name: "",
+      category: "",
+      stock: "",
+      image: "",
+      description: "",
     });
 
     useEffect(() => {
     if (product) {
-        setFormData({
+      setFormData({
         name: product.name,
         category: product.category,
         stock: product.stock,
-        });
+        image: product.image || "",
+        description: product.description || "",
+      });
     }
     }, [product]);
 
@@ -45,11 +49,13 @@ import { useState, useEffect } from "react";
         }
 
         onUpdate({
-            id: product.id,
-            name: formData.name,
-            category: formData.category,
-            stock: stockNumber,
-            status,
+          id: product.id,
+          name: formData.name,
+          category: formData.category,
+          stock: stockNumber,
+          status,
+          image: formData.image,
+          description: formData.description,
         });
 
         onClose();
@@ -156,6 +162,63 @@ import { useState, useEffect } from "react";
                 })
             }
             className="w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+
+          </div>
+
+          {/* IMAGE URL */}
+          <div>
+
+            <label className="block text-sm font-medium text-slate-700 mb-2">
+              Image URL
+            </label>
+
+            <input
+              type="text"
+              value={formData.image}
+              onChange={(e) =>
+                setFormData({
+                  ...formData,
+                  image: e.target.value,
+                })
+              }
+              className="w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+
+          </div>
+
+          {/* DESCRIPTION */}
+
+          <div>
+
+            <label className="block text-sm font-medium text-slate-700 mb-2">
+
+              Description
+
+            </label>
+
+            <textarea
+
+              rows="4"
+
+              placeholder="Enter product description"
+
+              value={formData.description}
+
+              onChange={(e) =>
+
+                setFormData({
+
+                  ...formData,
+
+                  description: e.target.value,
+
+                })
+
+              }
+
+              className="w-full border border-slate-300 rounded-xl px-4 py-3"
+
             />
 
           </div>

@@ -10,10 +10,13 @@ import AdminLayout from "../layouts/AdminLayout";
 import Home from "../pages/public/Home";
 import About from "../pages/public/About";
 import ProductList from "../pages/public/ProductList";
+import ProductDetail from "../pages/public/ProductDetail";
 import Products from "../pages/admin/Products";
 import Categories from "../pages/admin/Categories";
 import Users from "../pages/admin/Users";
+import Reports from "../pages/admin/Reports";
 import Settings from "../pages/admin/Settings";
+import Contact from "../pages/public/Contact";
 
 import Dashboard from "../pages/admin/Dashboard";
 
@@ -31,6 +34,8 @@ const AppRoutes = () => {
           <Route index element={<Home />} />
           <Route path="about" element={<About />} />
           <Route path="products" element={<ProductList />} />
+          <Route path="products/:id" element={<ProductDetail />} />
+          <Route path="contact" element={<Contact />} />
         </Route>
 
         {/* ADMIN */}
@@ -47,6 +52,7 @@ const AppRoutes = () => {
         <Route path="products" element={<Products />} />
         <Route path="categories" element={<Categories />} />
         <Route path="users" element={<Users />} />
+        <Route path="reports" element={<Reports />} />
         <Route path="settings" element={<Settings />} />
         </Route>
 

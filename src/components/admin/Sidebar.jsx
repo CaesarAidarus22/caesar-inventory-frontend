@@ -5,6 +5,7 @@ import {
   Users,
   Settings,
   LogOut,
+  FileText,
 } from "lucide-react";
 
 import { NavLink, useNavigate } from "react-router-dom";
@@ -47,6 +48,13 @@ const Sidebar = () => {
       icon: <Users size={20} />,
       path: "/admin/users",
     },
+
+    {
+      name: "Reports",
+      icon: <FileText size={20} />,
+      path: "/admin/reports",
+    },
+
     {
       name: "Settings",
       icon: <Settings size={20} />,

@@ -4,6 +4,7 @@ import api from "../../services/api";
 const Users = () => {
 
   const [users, setUsers] = useState([]);
+  const [searchTerm, setSearchTerm] = useState("");
 
   const fetchUsers = async () => {
 
@@ -27,6 +28,12 @@ const Users = () => {
 
   }, []);
 
+  const filteredUsers = users.filter((user) =>
+    user.fullName
+      .toLowerCase()
+      .includes(searchTerm.toLowerCase())
+  );
+
   return (
 
     <div>
@@ -41,6 +48,19 @@ const Users = () => {
         <p className="text-slate-500 mt-2">
           Manage system users
         </p>
+
+      </div>
+
+      {/* SEARCH */}
+      <div className="mb-6">
+
+        <input
+          type="text"
+          placeholder="Search user..."
+          value={searchTerm}
+          onChange={(e) => setSearchTerm(e.target.value)}
+          className="w-full max-w-md px-4 py-3 border border-slate-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500"
+        />
 
       </div>
 
@@ -71,7 +91,7 @@ const Users = () => {
 
           <tbody>
 
-            {users.map((user) => (
+            {filteredUsers.map((user) => (
 
               <tr
                 key={user.id}

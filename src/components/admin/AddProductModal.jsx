@@ -11,9 +11,11 @@ const AddProductModal = ({
  if (!isOpen) return null;
 
     const [formData, setFormData] = useState({
-    name: "",
-    category: "",
-    stock: "",
+      name: "",
+      category: "",
+      stock: "",
+      image: "",
+      description: "",
     });
 
     
@@ -31,17 +33,21 @@ const handleSubmit = (e) => {
     status = "Low Stock";
     }
 
-    onAddProduct({
+  onAddProduct({
     name: formData.name,
     category: formData.category,
     stock: stockNumber,
     status,
-    });
+    image: formData.image,
+    description: formData.description,
+  });
 
   setFormData({
     name: "",
     category: "",
     stock: "",
+    image: "",
+    description: "",
   });
 
   onClose();
@@ -149,6 +155,64 @@ const handleSubmit = (e) => {
             />
 
           </div>
+
+          {/* IMAGE URL */}
+          <div>
+
+            <label className="block text-sm font-medium text-slate-700 mb-2">
+              Image URL
+            </label>
+
+            <input
+              type="text"
+              placeholder="https://example.com/image.jpg"
+              value={formData.image}
+              onChange={(e) =>
+                setFormData({
+                  ...formData,
+                  image: e.target.value,
+                })
+              }
+              className="w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
+            />
+
+          </div>
+
+      {/* DESCRIPTION */}
+
+      <div>
+
+        <label className="block text-sm font-medium text-slate-700 mb-2">
+
+          Description
+
+        </label>
+
+        <textarea
+
+          rows="4"
+
+          placeholder="Enter product description"
+
+          value={formData.description}
+
+          onChange={(e) =>
+
+            setFormData({
+
+              ...formData,
+
+              description: e.target.value,
+
+            })
+
+          }
+
+          className="w-full border border-slate-300 rounded-xl px-4 py-3"
+
+        />
+
+      </div>
 
           {/* BUTTONS */}
           <div className="flex justify-end gap-3 pt-4">

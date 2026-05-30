@@ -1,6 +1,6 @@
 import { Outlet } from "react-router-dom";
 import PublicNavbar from "../components/public/PublicNavbar";
-import Footer from "../components/public/Footer";
+import PublicFooter from "../components/public/PublicFooter";
 
 const PublicLayout = () => {
   return (
@@ -12,7 +12,7 @@ const PublicLayout = () => {
         <Outlet />
       </main>
 
-      <Footer />
+      <PublicFooter />
 
     </div>
   );
