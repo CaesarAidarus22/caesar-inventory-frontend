@@ -55,24 +55,48 @@ const Contact = () => {
     <div className="max-w-7xl mx-auto px-6 py-16">
 
       {/* HEADER */}
-      <div className="text-center mb-12">
+        <section
+        className="relative rounded-3xl overflow-hidden mb-16"
+        style={{
+            backgroundImage:
+            "url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80')",
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+        }}
+        >
 
-        <h1 className="text-5xl font-bold text-slate-800">
-          Laporan Inventaris
-        </h1>
+        <div className="absolute inset-0 bg-black/60"></div>
 
-        <p className="text-slate-500 mt-4 text-lg max-w-3xl mx-auto">
-          Halaman ini digunakan oleh petugas gudang untuk melaporkan
-          kondisi inventaris kepada administrator, seperti stok habis,
-          stok menipis, barang rusak, atau permintaan restock produk.
-        </p>
+        <div className="relative py-24 px-6 text-center text-white">
 
-      </div>
+            <h1 className="text-5xl md:text-6xl font-bold mb-4">
+            Laporan Inventaris
+            </h1>
+
+            <p className="max-w-3xl mx-auto text-lg text-slate-200">
+            Laporkan kondisi stok, barang rusak, stok menipis,
+            maupun permintaan restock kepada administrator.
+            </p>
+
+        </div>
+
+        </section>
 
       {/* REPORT TYPES */}
       <div className="grid md:grid-cols-4 gap-6 mb-12">
 
-        <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+        <div className="
+            bg-white
+            p-6
+            rounded-2xl
+            shadow-sm
+            border
+            border-slate-200
+            hover:shadow-xl
+            hover:-translate-y-2
+            transition
+            duration-300
+            ">
 
           <Package
             className="text-blue-500 mb-3"
@@ -89,7 +113,18 @@ const Contact = () => {
 
         </div>
 
-        <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+        <div className="
+            bg-white
+            p-6
+            rounded-2xl
+            shadow-sm
+            border
+            border-slate-200
+            hover:shadow-xl
+            hover:-translate-y-2
+            transition
+            duration-300
+            ">
 
           <AlertTriangle
             className="text-yellow-500 mb-3"
@@ -106,7 +141,18 @@ const Contact = () => {
 
         </div>
 
-        <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+        <div className="
+            bg-white
+            p-6
+            rounded-2xl
+            shadow-sm
+            border
+            border-slate-200
+            hover:shadow-xl
+            hover:-translate-y-2
+            transition
+            duration-300
+            ">
 
           <ShieldAlert
             className="text-red-500 mb-3"
@@ -123,7 +169,18 @@ const Contact = () => {
 
         </div>
 
-        <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+        <div className="
+            bg-white
+            p-6
+            rounded-2xl
+            shadow-sm
+            border
+            border-slate-200
+            hover:shadow-xl
+            hover:-translate-y-2
+            transition
+            duration-300
+            ">
 
           <ClipboardList
             className="text-green-500 mb-3"
@@ -153,7 +210,39 @@ const Contact = () => {
           Isi formulir berikut untuk mengirim laporan kepada admin gudang.
         </p>
 
+        <div className="grid md:grid-cols-3 gap-6 mb-12">
+
+            <div className="bg-white rounded-2xl p-6 text-center shadow-sm border border-slate-200">
+                <h3 className="text-4xl font-bold text-red-500">
+                24/7
+                </h3>
+                <p className="text-slate-500 mt-2">
+                Monitoring Inventaris
+                </p>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 text-center shadow-sm border border-slate-200">
+                <h3 className="text-4xl font-bold text-blue-500">
+                Cepat
+                </h3>
+                <p className="text-slate-500 mt-2">
+                Pelaporan Real-time
+                </p>
+            </div>
+
+            <div className="bg-white rounded-2xl p-6 text-center shadow-sm border border-slate-200">
+                <h3 className="text-4xl font-bold text-green-500">
+                Aman
+                </h3>
+                <p className="text-slate-500 mt-2">
+                Data Tersimpan
+                </p>
+            </div>
+
+            </div>
+
             <form onSubmit={handleSubmit} className="space-y-5" >
+                <div className="grid md:grid-cols-2 gap-5 mb-5">
 
                 <input
                 type="text"
@@ -238,6 +327,7 @@ const Contact = () => {
             Tinggi
         </option>
         </select>
+        </div>
 
         <textarea
         rows="6"
@@ -251,11 +341,22 @@ const Contact = () => {
         placeholder="Jelaskan kondisi inventaris atau kendala yang ditemukan..."
         className="w-full border border-slate-300 rounded-xl px-4 py-3 focus:outline-none focus:ring-2 focus:ring-blue-500"
         />
+        
 
           <button
             type="submit"
-            className="bg-blue-500 hover:bg-blue-600 text-white px-6 py-3 rounded-xl transition"
-          >
+            className="
+                w-full
+                bg-blue-600
+                hover:bg-blue-700
+                text-white
+                font-semibold
+                py-4
+                rounded-2xl
+                transition
+                shadow-lg
+                hover:shadow-xl
+                ">
             Kirim Laporan
           </button>
 

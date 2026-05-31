@@ -14,6 +14,7 @@ import {
   Package,
   CheckCircle,
   AlertTriangle,
+  ClipboardList,
 } from "lucide-react";
 
 import api from "../../services/api";
@@ -23,6 +24,7 @@ const Dashboard = () => {
   const [products, setProducts] = useState([]);
   const [categories, setCategories] = useState([]);
   const [users, setUsers] = useState([]);
+  const [reports, setReports] = useState([]);
 
   useEffect(() => {
 

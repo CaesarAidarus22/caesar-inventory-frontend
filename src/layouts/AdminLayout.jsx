@@ -22,14 +22,14 @@ const AdminLayout = () => {
       )}
 
       {/* SIDEBAR */}
-      <div
-        className={`
-          fixed lg:static z-50 top-0 left-0 h-full
-          transform transition-transform duration-300
-          ${sidebarOpen ? "translate-x-0" : "-translate-x-full"}
-          lg:translate-x-0
-        `}
-      >
+        <div
+          className={`
+            fixed lg:sticky z-50 top-0 left-0 h-screen
+            transform transition-transform duration-300
+            ${sidebarOpen ? "translate-x-0" : "-translate-x-full"}
+            lg:translate-x-0
+          `}
+        >
 
         <Sidebar closeSidebar={() => setSidebarOpen(false)} />
 
@@ -42,7 +42,7 @@ const AdminLayout = () => {
           openSidebar={() => setSidebarOpen(true)}
         />
 
-        <main className="p-6">
+        <main className="flex-1 p-6 overflow-auto">
 
           <Outlet />
 

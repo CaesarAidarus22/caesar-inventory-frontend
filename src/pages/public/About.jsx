@@ -3,22 +3,30 @@ const About = () => {
     <div>
 
       {/* HERO */}
-      <section className="bg-white">
+      <section
+        className="relative text-white"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&q=80')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      >
+        <div className="absolute inset-0 bg-black/60"></div>
 
-        <div className="max-w-7xl mx-auto px-6 py-20 text-center">
+        <div className="relative max-w-7xl mx-auto px-6 py-28 text-center">
 
-          <h1 className="text-5xl font-bold text-slate-800 mb-6">
+          <h1 className="text-6xl font-bold mb-6">
             Tentang Caesar Inventory
           </h1>
 
-          <p className="max-w-3xl mx-auto text-lg text-slate-600">
-            Caesar Inventory merupakan sistem manajemen inventaris berbasis web
-            yang dirancang untuk membantu pengelolaan produk, kategori, dan stok
-            secara efektif, cepat, dan terorganisir.
+          <p className="max-w-3xl mx-auto text-xl text-slate-200">
+            Sistem manajemen inventaris modern yang membantu administrator
+            dan petugas gudang dalam mengelola produk, stok, kategori,
+            serta laporan inventaris secara terintegrasi.
           </p>
 
         </div>
-
       </section>
 
       {/* DESCRIPTION */}
@@ -48,6 +56,40 @@ const About = () => {
 
       </section>
 
+      <section className="max-w-7xl mx-auto px-6 py-12">
+
+        <div className="grid md:grid-cols-2 gap-10 items-center">
+
+          <div>
+
+            <h2 className="text-4xl font-bold text-slate-800 mb-6">
+              Tujuan Sistem
+            </h2>
+
+            <p className="text-slate-600 leading-8">
+              Caesar Inventory dibuat untuk membantu proses pengelolaan
+              inventaris agar lebih cepat, akurat, dan terstruktur.
+              Sistem memungkinkan administrator memantau stok barang,
+              mengelola kategori produk, serta menerima laporan dari
+              petugas gudang secara real-time.
+            </p>
+
+          </div>
+
+          <div>
+
+            <img
+              src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=80"
+              alt="Warehouse"
+              className="rounded-3xl shadow-lg"
+            />
+
+          </div>
+
+        </div>
+
+      </section>
+
       {/* FEATURES */}
       <section className="max-w-7xl mx-auto px-6 py-10">
 
@@ -55,7 +97,7 @@ const About = () => {
           Fitur Utama
         </h2>
 
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4">
 
           <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
 
@@ -94,6 +136,52 @@ const About = () => {
               pengelolaan akses sistem.
             </p>
 
+          </div>
+
+          <div className="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+
+              <h3 className="text-xl font-semibold mb-3">
+                📋 Laporan Inventaris
+              </h3>
+
+              <p className="text-slate-600">
+                Petugas gudang dapat mengirim laporan stok habis,
+                stok menipis, barang rusak, atau permintaan restock
+                kepada administrator.
+              </p>
+
+            </div>
+
+        </div>
+
+      </section>
+
+      <section className="max-w-7xl mx-auto px-6 py-16">
+
+        <h2 className="text-3xl font-bold text-center text-slate-800 mb-10">
+          Statistik Sistem
+        </h2>
+
+        <div className="grid md:grid-cols-4 gap-6">
+
+          <div className="bg-blue-500 text-white p-8 rounded-2xl text-center">
+            <h3 className="text-4xl font-bold">5+</h3>
+            <p className="mt-2">Produk</p>
+          </div>
+
+          <div className="bg-green-500 text-white p-8 rounded-2xl text-center">
+            <h3 className="text-4xl font-bold">3+</h3>
+            <p className="mt-2">Kategori</p>
+          </div>
+
+          <div className="bg-purple-500 text-white p-8 rounded-2xl text-center">
+            <h3 className="text-4xl font-bold">2</h3>
+            <p className="mt-2">Role Pengguna</p>
+          </div>
+
+          <div className="bg-orange-500 text-white p-8 rounded-2xl text-center">
+            <h3 className="text-4xl font-bold">100%</h3>
+            <p className="mt-2">Web Based</p>
           </div>
 
         </div>

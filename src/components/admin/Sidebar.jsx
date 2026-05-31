@@ -63,7 +63,7 @@ const Sidebar = () => {
   ];
 
   return (
-    <aside className="w-64 min-h-screen bg-[#0F172A] text-white flex flex-col justify-between shadow-2xl">
+    <aside className="w-64 h-screen bg-[#0F172A] text-white flex flex-col shadow-2xl">
 
       {/* TOP SECTION */}
       <div>
@@ -82,7 +82,7 @@ const Sidebar = () => {
         </div>
 
         {/* NAVIGATION */}
-        <nav className="p-4 space-y-2">
+        <nav className="p-4 space-y-2 flex-1">
 
           {menuItems.map((item, index) => (
             <NavLink

@@ -41,24 +41,36 @@ const fetchProducts = async () => {
     <div>
 
       {/* HERO SECTION */}
-      <section className="bg-gradient-to-r from-blue-600 to-blue-500 text-white">
+      <section
+        className="relative text-white"
+        style={{
+          backgroundImage:
+            "url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1600')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
+      >
 
-        <div className="max-w-7xl mx-auto px-6 py-24 text-center">
+        {/* Overlay */}
+        <div className="absolute inset-0 bg-black/60"></div>
 
-          <h1 className="text-5xl md:text-6xl font-bold mb-6">
+        <div className="relative max-w-7xl mx-auto px-6 py-36 text-center">
+
+          <h1 className="text-5xl md:text-7xl font-bold mb-6">
             Caesar Inventory System
           </h1>
 
-          <p className="text-xl max-w-3xl mx-auto mb-8">
-            Modern inventory management platform for tracking products,
-            categories, and stock efficiently.
+          <p className="text-xl max-w-3xl mx-auto mb-8 text-slate-200">
+            Sistem manajemen inventaris modern untuk membantu pengelolaan
+            produk, kategori, dan stok barang secara efisien, cepat,
+            dan terintegrasi.
           </p>
 
           <Link
             to="/products"
-            className="bg-white text-blue-600 px-8 py-4 rounded-xl font-semibold hover:bg-slate-100 transition"
+            className="bg-blue-500 hover:bg-blue-600 px-8 py-4 rounded-xl font-semibold transition"
           >
-            Explore Products
+            Jelajahi Produk
           </Link>
 
         </div>
